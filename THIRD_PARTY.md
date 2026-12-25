@@ -24,7 +24,7 @@ The Windows Store installation is managed by Windows. Do not change the protecte
 
 ## Source materials
 
-See [SOURCE_DOWNLOADS.md](SOURCE_DOWNLOADS.md) and the [Releases page](https://github.com/n1viewer/n1-video-player/releases). The [2.14.79 third-party source release](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-1a33f61934fb074e6903ad36) is published. Its archive and checksum are available in Releases.
+See [SOURCE_DOWNLOADS.md](SOURCE_DOWNLOADS.md) and the [Releases page](https://github.com/n1viewer/n1-video-player/releases). The [third-party source release for runtime `0dd4e795fb79db7ed4b0d087`](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-0dd4e795fb79db7ed4b0d087) includes the main archive, two MSYS2 supplements and their checksums. The [historical 2.14.79 third-party source release](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-1a33f61934fb074e6903ad36) remains available. Match the Runtime ID from your installed package reference and consult the release-specific notices and build instructions.
 
 VLC, libVLC and FFmpeg are third-party projects. N1 Video Player is independently developed and is not endorsed by VideoLAN or the FFmpeg project.
 
