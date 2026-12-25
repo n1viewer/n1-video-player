@@ -6,12 +6,15 @@
 
 ## Download
 
-**N1 Video Player 2.14.79** — Windows x64 standalone installer.
+**N1 Video Player 2.20.30** — Windows x64 standalone installer.
+
+What's new: Optimized HEVC (H.265) video decoding for improved playback stability.
 
 - [Download the installer](https://n1viewer.com/downloads/N1VideoPlayer_Setup.exe)
 - [Official product page](https://n1viewer.com/video-player/)
+- [Microsoft Store](https://apps.microsoft.com/detail/9N77R2HXPL0Q)
 
-The installer is hosted on the official website. The Microsoft Store edition is subject to Store publication availability. Third-party source bundles in Releases are not application installers.
+The installer is hosted on the official website. The Microsoft Store edition is available separately; its current version can differ from the standalone release. Third-party source bundles in Releases are not application installers.
 
 ## Picture quality
 
@@ -58,6 +61,8 @@ N1 Video Player is proprietary. The open-source components used by the player re
 - [Official license information](https://n1viewer.com/video-player/licenses/)
 - [Privacy policy](https://n1viewer.com/video-player/privacy/)
 
-**Source availability:** [N1 Video Player 2.14.79 third-party source release](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-1a33f61934fb074e6903ad36) is published (runtime ID `1a33f61934fb074e6903ad36`). [Download source bundle](https://github.com/n1viewer/n1-video-player/releases/download/runtime-1a33f61934fb074e6903ad36/N1VP-third-party-source-1a33f61934fb074e6903ad36.zip) · [SHA-256 file](https://github.com/n1viewer/n1-video-player/releases/download/runtime-1a33f61934fb074e6903ad36/N1VP-third-party-source-1a33f61934fb074e6903ad36.zip.sha256). The verified Store and standalone installer runtime inventories match.
+**Source availability:** [Third-party source release for runtime `0dd4e795fb79db7ed4b0d087`](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-0dd4e795fb79db7ed4b0d087) includes the main archive and two MSYS2 supplements. See the [matching source index and SHA-256 files](SOURCE_DOWNLOADS.md); match the Runtime ID from your installed package reference.
+
+The historical [N1 Video Player 2.14.79 third-party source release](https://github.com/n1viewer/n1-video-player/releases/tag/runtime-1a33f61934fb074e6903ad36) remains available (runtime ID `1a33f61934fb074e6903ad36`). [Download its source bundle](https://github.com/n1viewer/n1-video-player/releases/download/runtime-1a33f61934fb074e6903ad36/N1VP-third-party-source-1a33f61934fb074e6903ad36.zip) · [SHA-256 file](https://github.com/n1viewer/n1-video-player/releases/download/runtime-1a33f61934fb074e6903ad36/N1VP-third-party-source-1a33f61934fb074e6903ad36.zip.sha256).
 
 The website and in-app links remain on n1viewer.com. Large source archives and their checksums are hosted in [GitHub Releases](https://github.com/n1viewer/n1-video-player/releases), not on the website.
